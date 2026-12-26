@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Laundry Legend",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "npm.cmd run dev -- --port 5173 --strictPort",
+      "cwd": "${workspaceFolder}",
+      "serverReadyAction": {
+        "pattern": "ready in",
+        "uriFormat": "http://localhost:5173",
+        "action": "debugWithChrome",
+        "webRoot": "${workspaceFolder}",
+        "killOnServerStop": true
+      }
+    }
+  ]
+}
